@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/9058636/218943684-ca9d21ba-4bfe-4cb0-9cd8-7ace0827c742.png)
 
-# UGRMPBase Un repo base para la asignatura Metodología de la programación
+# UGRMP25 Un repo base para la asignatura Metodología de la programación
 
 <!-- ![image](https://user-images.githubusercontent.com/9058636/154716516-2ef804b3-e2f4-4cdc-971e-771049323063.png)
 Para estar al día de las incidencias de la asignatura y tener contacto directo con los profesores puedes unirte al grupo de Telegram de algunas titulaciones
@@ -11,15 +11,15 @@ Para estar al día de las incidencias de la asignatura y tener contacto directo 
 <!--- introducción a la asignatura.-->
 <!--- Documentos de apoyo al videotutorial para la preparación del entorno de trabajo en el ordenador. En él se describe, a rasgos generales, cómo preparar el ordenador para la asignatura e incluye enlaces a otros videotutoriales, PDF, o Webs con descripciones más precisas de cada aspecto concreto. Este documento en PDF que aparece aquí son las transparencias del videotutorial y contiene los enlaces desde los que acceder a las herramientas y documentos que se citan en el vídeo.  -->
 <!--  - Las transparencias del vídeo con enlaces  -->
-- Repositorio en github de las prácticas de la asignatura:  https://github.com/andrescanoutrera/UGRMPBase
+- Repositorio en github de las prácticas de la asignatura de MP del curso 2024-2025:  https://github.com/andrescanoutrera/UGRMP25
 
   - <a name="repo"></a>Descargar el repo:
     ```
-    git clone https://github.com/andrescanoutrera/UGRMPBase UGRMPBase
+    git clone https://github.com/andrescanoutrera/UGRMP25 UGRMP25
     ``` 
   - Mantener el repo actualizado con los últimos cambios
     ```
-    cd UGRMPBase
+    cd UGRMP25
     git pull
     ```
 - [Videotutorial](https://drive.google.com/file/d/1HkdEueUfbA9n8aLdPhaF0WxcK4q6xl70/view?usp=drive_link) Primeros pasos (descarga del repositorio UGMPBase).
